@@ -1,7 +1,6 @@
 # csv-profiler
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-csv-profiler)](https://pypi.org/project/trysac-csv-profiler/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-csv-profiler)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u072-csv-profiler/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u072-csv-profiler/actions/workflows/ci.yml)
 
 Profile a CSV or XLSX sheet: inferred types, nulls, duplicates, ranges, top values and warnings, as JSON or a script-free self-contained HTML page
@@ -12,10 +11,12 @@ Before loading a spreadsheet someone sent, analysts need to know its types, null
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-csv-profiler
+pip install "git+https://github.com/Trysac/u072-csv-profiler"
 # or
-uv add trysac-csv-profiler
+uv add "git+https://github.com/Trysac/u072-csv-profiler"
 ```
 
 Requires Python 3.10 or newer. The only runtime dependency is `openpyxl>=3.1,<4`, used for `.xlsx`.
